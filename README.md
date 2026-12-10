@@ -68,23 +68,27 @@ The interactive report consists of three pages:
 
 ```text
 olist-ecommerce-analysis/
-│
 ├── sql/
+│   ├── README.md
 │   ├── 01_data_validation.sql
 │   ├── 02_sales_analysis.sql
 │   ├── 03_category_analysis.sql
 │   ├── 04_customer_analysis.sql
 │   ├── 05_logistics_analysis.sql
 │   └── 06_advanced_sql.sql
-│
 ├── data/
+│   ├── README.md
 │   ├── monthly_revenue.csv
 │   ├── monthly_orders_aov.csv
 │   └── category_analysis.csv
-│
 ├── powerbi/
+│   ├── README.md
 │   └── Olist_Ecommerce_Analysis.pbix
-│
+├── images/
+│   ├── README.md
+│   ├── sales_overview.png
+│   ├── customers.png
+│   └── logistics.png
 └── README.md
 ```
 
